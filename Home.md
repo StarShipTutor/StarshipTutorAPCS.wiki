@@ -1,4 +1,4 @@
-## Intele J Notes
+## Intelli J IDEA Notes
 
 ## AP CS Notes
 
