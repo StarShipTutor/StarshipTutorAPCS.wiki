@@ -21,3 +21,5 @@ Then paste
 * https://docs.oracle.com/en/java/javase/13/docs/api
 
 No the official online documentation is assessable to the Intellij help system.
+
+click on a class and select Shift F1 to goto the online documentation for that class.
