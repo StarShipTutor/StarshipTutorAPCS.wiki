@@ -8,17 +8,17 @@ Naming Conventions
 
 ## Arrays ( [Doc](https://docs.oracle.com/en/java/javase/13/docs/api/java.base/java/util/Arrays.html) )
 
-int[] theArray;
+int[] theArray; // Declare
 
-theArray = new int[] {21, 22, 23, 24, 25};
-
----
-
-int[] theArray = {21, 22, 23, 24, 25};
+theArray = new int[] {21, 22, 23, 24, 25}; // Instantiate
 
 ---
 
-int[] theArray = new int [5]; // array of length 5
+int[] theArray = {21, 22, 23, 24, 25}; // Declare & Instantiate
+
+---
+
+int[] theArray = new int [5]; // array of length 5 -- ???
 
 Array Methods
 
