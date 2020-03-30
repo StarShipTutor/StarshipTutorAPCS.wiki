@@ -24,6 +24,8 @@ Array Methods
 
 import java.util.Arrays;
 
+* Arrays have length  -- int theLength = array.length;
+
 * Arrays.equals ( array1, array2 );
 * Arrays.copyOfRange ( array, start, stop );
 * Arrays.toString ( array );
