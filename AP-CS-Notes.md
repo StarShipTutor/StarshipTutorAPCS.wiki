@@ -1,0 +1,31 @@
+Naming Conventions
+
+## Variable Names
+
+* camelCase - thisIsAVariableName
+* Names cannot begin with a number
+## Creating arrays
+
+int[] theArray;
+
+theArray = new int[] {21, 22, 23, 24, 25};
+
+---
+
+int[] theArray = {21, 22, 23, 24, 25};
+
+---
+
+int[] theArray = new int [5]; // array of length 5
+
+Array Methods
+
+import java.util.Arrays;
+
+* Arrays.equals ( array1, array2 );
+* Arrays.copyOfRange ( array, start, stop );
+* Arrays.toString ( array );
+* Arrays.sort ( array );
+* Arrays.binarySearch ( array, value );
+
+
