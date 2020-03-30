@@ -16,7 +16,7 @@ theArray = new int[] {21, 22, 23, 24, 25}; // Instantiate
 
 int[] theArray = {21, 22, 23, 24, 25}; // Declare & Instantiate
 
----
+--
 
 int[] theArray = new int [5]; // array of length 5 -- ???
 
