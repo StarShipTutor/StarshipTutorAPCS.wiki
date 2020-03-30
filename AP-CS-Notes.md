@@ -2,7 +2,7 @@ Naming Conventions
 
 ## Variable Names
 
-* camelCase - thisIsAVariableName
+* camelCase - thisIsAVariableName, ThisIsAClassName
 * Names cannot begin with a number
 
 
