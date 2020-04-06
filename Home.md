@@ -9,7 +9,7 @@
 
 * Primitive Data Types
 * Reference Data Type
-  * String
+ * String
 
 ### Control flow
 
