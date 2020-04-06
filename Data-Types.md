@@ -1,4 +1,4 @@
 ## Data Types
 
-* Primitive Data Types
-* Reference Data Type
+* [Primitive Data Types](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Primitive-Data-Types)
+* [Reference Data Type]()
