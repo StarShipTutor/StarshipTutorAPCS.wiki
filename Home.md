@@ -32,9 +32,16 @@
 
 ### Object Oriented Software - Theory
 
+* Packages
+* Classes
+* Methodes
+* Object Oriented Design
+* Design Patterns 
 
 ### Object Oriented Software - Examples
 
+* Test Examples
+* Design Patterns
 
 ## Test Apps
 
