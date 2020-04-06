@@ -1,4 +1,4 @@
-## AP CS Notes
+## AP CS Java Notes
 
 ### Data Types
 
