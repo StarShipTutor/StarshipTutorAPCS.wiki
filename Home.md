@@ -5,6 +5,7 @@
 * Primitive Data Types
 * Primitive Wrappers
 * Reference Data Type
+* Operators
 
 ### Control Flow
 
