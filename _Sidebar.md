@@ -2,6 +2,6 @@
 1. Control flow
 1. Data Structures
 1. Sorting & Searching
-1. O O - Theory
-1. O O - Examples
+1. OOS - Theory
+1. OOS - Examples
 
