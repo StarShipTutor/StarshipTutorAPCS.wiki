@@ -1,3 +1,4 @@
+1. [Home]()
 1. Data Types
 1. Control flow
 1. Data Structures
