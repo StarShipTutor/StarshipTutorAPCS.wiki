@@ -2,6 +2,6 @@
 ## Control flow
 Data Structures
 Sorting & Searching
-## OO Software - Theory
-## OO Software - Examples
+### OO Software - Theory
+### OO Software - Examples
 
