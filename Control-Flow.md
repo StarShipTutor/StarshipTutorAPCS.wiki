@@ -1,4 +1,4 @@
-### Control flow
+### Control Flow
 
 * Branches
 * Loops
