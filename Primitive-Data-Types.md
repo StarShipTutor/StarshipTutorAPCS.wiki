@@ -15,5 +15,3 @@
 * float
 * double
 
-## Primitive Data Wrappers
-
