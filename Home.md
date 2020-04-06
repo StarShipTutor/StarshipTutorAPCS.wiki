@@ -4,6 +4,7 @@
 
 * Primitive Data Types
 * Reference Data Type
+
 ### Control flow
 
 * Branches
