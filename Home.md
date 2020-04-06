@@ -6,7 +6,7 @@
 * Primitive Wrappers
 * Reference Data Type
 
-### Control flow
+### Control Flow
 
 * Branches
 * Loops
