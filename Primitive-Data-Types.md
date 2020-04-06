@@ -3,7 +3,7 @@
 * boolean
 * char
 
-## Integers Data Types
+## Integer Data Types
 
 * byte
 * short
