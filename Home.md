@@ -1,10 +1,27 @@
 ## Intelli J IDEA Notes
 
 * Install Intelli J IDEA ( Page )
-
-Oracle Java Documentation ( [Java 13](https://docs.oracle.com/en/java/javase/13/docs/api/index.html) )
+* Oracle Java Documentation ( [Java 13](https://docs.oracle.com/en/java/javase/13/docs/api/index.html) )
  
 ## AP CS Notes
+
+### Data Types
+
+
+### Control flow
+
+
+### Data Structures
+
+
+### Sorting & Searching
+
+
+### Object Oriented Software - Theory
+
+
+### Object Oriented Software - Examples
+
 
 ## Test Apps
 
