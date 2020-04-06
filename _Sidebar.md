@@ -1,7 +1,7 @@
 1. Data Types
 1. Control flow
-Data Structures
-Sorting & Searching
-### OO Software - Theory
-* OO Software - Examples
+1. Data Structures
+1. Sorting & Searching
+1. OO Software - Theory
+1. OO Software - Examples
 
