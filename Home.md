@@ -9,6 +9,8 @@
 
 * Primitive Data Types
 * Reference Data Type
+  * Theory
+  * Array
   * String
 
 ### Control flow
