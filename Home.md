@@ -3,6 +3,7 @@
 ### Data Types
 
 * Primitive Data Types
+* Primitive Wrappers
 * Reference Data Type
 
 ### Control flow
