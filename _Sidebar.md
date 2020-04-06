@@ -3,5 +3,5 @@
 1. Data Structures
 1. Sorting & Searching
 1. OOS - Theory
-1. OOS - Examples
+1. [OOS - Examples](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Object-Oriented-Software---Examples)
 
