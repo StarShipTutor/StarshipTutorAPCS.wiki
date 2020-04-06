@@ -1,1 +1,4 @@
-Data Types
+## Data Types
+
+* Primitive Data Types
+* Reference Data Type
