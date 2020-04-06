@@ -15,9 +15,17 @@
 
 ### Control flow
 
+* Branches
+* Loops
+* Methods
+* Interaction with Variables
 
 ### Data Structures
 
+* Array
+* Stack
+* Queue
+* Linked Lists
 
 ### Sorting & Searching
 
