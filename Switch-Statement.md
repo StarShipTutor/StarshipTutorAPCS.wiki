@@ -1,5 +1,4 @@
-The execution jumps to the case labeled with the matching integer n.
-sdfsdf
+The execution jumps to the case labeled with the matching integer n. 
 
 ```
 switch(int n)
@@ -20,4 +19,5 @@ switch(int n)
      // Execute code block #4
      break;
 
+}; // On break execution continue after this line
 ```
