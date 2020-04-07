@@ -12,18 +12,20 @@ for ( int i = 0, i < 10, count++ )
 ## The While Loop
 
 ```
-while (int i < 10)
+int i = 0;
+while (i < 10)
 {
-   System.out.println(count);
+   System.out.println(i);
    count++;
 }
 ```
 ## The Do Loop
 
 ```
+int i = 0;
 do
 {
-   System.out.println(count);
-   count++;
+   System.out.println(i);
+   i++;
 } while (int i < 10)
 ```
