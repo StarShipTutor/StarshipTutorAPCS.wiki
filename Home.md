@@ -31,7 +31,7 @@
 
 * [Packages](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Packages)
 * [Classes](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Classes)
-* [Methodes](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Queue)
+* [Methodes](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Methodes)
 * [Object Oriented Design](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Object-Oriented-Design)
 * [Design Patterns](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Design-Patterns)
 
