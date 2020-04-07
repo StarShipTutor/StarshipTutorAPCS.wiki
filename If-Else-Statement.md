@@ -1,3 +1,6 @@
+The code block is executed if the () contains a statement that evaluates to the boolean 'true'.
+The statements can be chained with additional 'else' or 'else if' key words.
+
 ```
    if (n == 1) 
    {
