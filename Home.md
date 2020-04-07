@@ -29,11 +29,11 @@
 
 ### Object Oriented Software - Theory
 
-* Packages
-* Classes
-* Methodes
-* Object Oriented Design
-* Design Patterns 
+* [Packages](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Packages)
+* [Classes](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Classes)
+* [Methodes](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Queue)
+* [Object Oriented Design](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Object-Oriented-Design)
+* [Design Patterns](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Design-Patterns)
 
 ### Object Oriented Software - Examples
 
