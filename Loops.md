@@ -5,19 +5,25 @@ There are three looping structures in Java.
 
 for ( int i = 0, i < 10, count++ )
 {
-   System.out.println(count);
+   System.out.println(i);
 }
 ```
-
-## The Do Loop
 
 ## The While Loop
 
 ```
-int count = 0;
-while (count < 10)
+while (int i < 10)
 {
    System.out.println(count);
    count++;
 }
+```
+## The Do Loop
+
+```
+do
+{
+   System.out.println(count);
+   count++;
+} while (int i < 10)
 ```
