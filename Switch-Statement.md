@@ -31,8 +31,7 @@ labelOne: // Code location labeled by labelOne:
 If ( jumpTolabelOne == true )
 {
    break labelOne;
-} else
-{
+} else {
    break labelTwo;
 }
 
