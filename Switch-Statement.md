@@ -5,11 +5,11 @@ switch(int n)
 {
    case 1:                         // Start here if n == 1
      // Execute code block #1
-     break;                        // Stop here
+     break;                        // Exit Switch
 
    case 2:                         // Start here if n == 2
      // Execute code block #2
-     break;                        // Stop here
+                                  // No Break fall through to next case
 
    case 3:                         // Start here if n == 3
      // Execute code block #3
