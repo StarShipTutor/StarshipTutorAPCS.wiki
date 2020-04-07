@@ -9,10 +9,10 @@
 
 ### Control Flow
 
-* Branches
-* Loops
-* Methods
-* Interaction with Variables
+* [Branches](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Branches)
+* [Loops](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Loops)
+* [Methods](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Methods)
+* [Control Flow and Interaction with Variables](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Interaction-with-Variables)
 
 ### Data Structures
 
