@@ -1,4 +1,4 @@
-if (n == 1) {
+```if (n == 1) {
     // Execute code block #1
 }
 else if (n == 2) {
@@ -9,4 +9,5 @@ else if (n == 3) {
 }
 else {
     // If all else fails, execute block #4
-}
+};
+```
