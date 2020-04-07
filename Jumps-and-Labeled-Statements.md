@@ -24,6 +24,16 @@ codeLabel: // Labeled line in code
 
 The continue keyword causes execution to jump to the end of the innermost while, for or do loop and continue from there. If the continue is followed by a label for an enclosing loop execution jumps to the end of that loop and continue from that point.
 
+```
+// Loop count number of even integers in the array arrayName[]
+
+numberOfEvens = 0;
+For ( i = 0; i < arrayName.length; i++ )
+{
+   if ( arrayName[i] % 2 == 0 ) continue;
+   numberOfEvens++;
+}
+
 ## Return
 
 The return keyword is used to indicate the return point from a method. When the return keyword is encountered execution returns to the point where the method was called. If the return keyword is followed by a return value then that value is inserted in the calling code replacing the method call and the statement is evaluated with the return value replacing the return value.
