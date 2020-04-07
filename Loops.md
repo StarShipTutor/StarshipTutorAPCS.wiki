@@ -1,4 +1,4 @@
-There are three looping structures in Java.
+There are three looping structures in Java. These loops print out the chars 0 to 9.
 
 ## The For Loop
 
