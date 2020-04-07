@@ -13,14 +13,17 @@ codeLabel:
 When the break keyword is encountered execution jumps to the end of the innermost containing while, do, for or switch statement. If the break keyword is followed by a label then execution continues at the labeled line in the code.
 
 ```
-break codeLabel; // Jump to labeled line of code
+break codeLabel; // Jump to labeled line in the code
 
 ... // Intervening code will not be executed.
 
-codeLabel: // Labeled line of code
+codeLabel: // Labeled line in code
 ```
 
 ## Continue
 
+The continue keyword causes execution to jump to the end of the innermost while, for or do loop and continue from there. If the continue is followed by a label for an enclosing loop execution jumps to the end of that loop and continue from that point.
+
 ## Return
 
+The return keyword is used to indicate the return point from a method. When the return keyword is encountered execution returns to the point where the method was called. If the return keyword is followed by a return value then that value is inserted in the calling code replacing the method call and the statement is evaluated with the return value replacing the return value.
