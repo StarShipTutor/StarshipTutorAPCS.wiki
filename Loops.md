@@ -1,5 +1,7 @@
+There are three looping structures in Java.
 
-## for
+```
+## The For Loop
 
 for ( int i = 0, i < 10, count++ )
 {
@@ -7,7 +9,7 @@ for ( int i = 0, i < 10, count++ )
 }
 ```
 
-## do
+## The Do Loop
 
 ## The While Loop
 
