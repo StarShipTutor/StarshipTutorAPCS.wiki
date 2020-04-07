@@ -21,3 +21,21 @@ switch(int n)
 
 }; // On break execution continue after this line
 ```
+
+In addition the 'break' statement can jump forward or back to a labeled location.
+
+```
+labelOne: // Code location labeled by labelOne:
+...
+
+If ( jumpTolabelOne == true )
+{
+   break labelOne;
+} else
+{
+   break labelTwo;
+}
+
+...
+
+labelTwo: // Code location labeled by labelTwo:
