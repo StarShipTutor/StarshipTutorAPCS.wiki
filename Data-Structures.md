@@ -1,7 +1,7 @@
 ### Data Structures
 
-* Array
-* Stack
-* Queue
-* Linked Lists
+* [Array](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Array)
+* [Stack](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Stack)
+* [Queue](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Queue)
+* [Linked Lists](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Linked-Lists)
 
