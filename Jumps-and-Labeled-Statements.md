@@ -28,11 +28,11 @@ The continue keyword causes execution to jump to the end of the innermost while,
 // Loop count number of even integers in the array arrayName[]
 
 numberOfEvens = 0;
-For ( i = 0; i < arrayName.length; i++ )
+for ( i = 0; i < arrayName.length; i++ )
 {
-   if ( arrayName[i] % 2 == 0 ) continue;
+   if ( arrayName[i] % 2 != 0 ) continue;
    numberOfEvens++;
-}
+} / End for loop
 
 ## Return
 
