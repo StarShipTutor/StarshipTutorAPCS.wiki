@@ -1,8 +1,8 @@
 There are three looping structures in Java.
 
-```
 ## The For Loop
 
+```
 for ( int i = 0, i < 10, count++ )
 {
    System.out.println(i);
