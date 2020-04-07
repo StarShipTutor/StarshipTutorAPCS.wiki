@@ -1,1 +1,7 @@
 ## Loops
+
+## for
+
+## do
+
+## while
