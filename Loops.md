@@ -27,5 +27,5 @@ do
 {
    System.out.println(i);
    i++;
-} while (int i < 10)
+} while (i < 10)
 ```
