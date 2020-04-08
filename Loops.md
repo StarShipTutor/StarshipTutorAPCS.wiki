@@ -38,9 +38,9 @@ Each element in the list object ( arrayOfPrimes[] in this case ) is placed in th
 
 int[] arrayOfPrimes = new int[] { 2, 3, 5, 7, 11, 13, 17, 19, 23, 29 };
 
-for(int bucket : arrayOfPrimes)
+for ( int bucket : arrayOfPrimes )
 {
-     System.out.println( bucket );
+     System.out.println ( bucket );
 
 }
 
