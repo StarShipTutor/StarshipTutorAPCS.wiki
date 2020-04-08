@@ -2,6 +2,8 @@
 
 ## Arithmetic
 
+If x = 7 and y = 2 then
+
 * Addition:       x + y = 9 
 * Subtraction:    x - y = 5
 * Multiplication:   x*y = 14
@@ -12,4 +14,6 @@
 ## Logical
 
 ## Language
+
+## Operator Precidence
 
