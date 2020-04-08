@@ -29,3 +29,19 @@ do
    i++;
 } while (i < 10)
 ```
+## The For Each Loop
+
+Each element in the list object ( arrayOfPrimes[] in this case ) is placed in the bucket at the top of the loop and the loop is executed. All list objects have an iterator method that allows the loop to start at the top and access each element one at a time.
+```
+
+// This is the loop that prints them
+
+int[] arrayOfPrimes = new int[] { 2, 3, 5, 7, 11, 13, 17, 19, 23, 29 }; // The Prime List
+
+for(int bucket : arrayOfPrimes)
+{
+     System.out.println( bucket );
+
+}
+
+```
