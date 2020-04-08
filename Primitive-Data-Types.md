@@ -1,3 +1,11 @@
+## Variable Declaration and Initialization
+
+```
+   int i, j, k;
+   float x = 1.0f, y = 1.0f;
+
+```
+
 ## Special Purpose Data Types
 
 * [boolean](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Boolean)
