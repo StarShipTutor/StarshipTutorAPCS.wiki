@@ -17,8 +17,10 @@ Boolean aBoolean, anotherBoolean;
 
 String aString;
 
-int value = Boolean.compare    ( a, b );           // Static Method
-int value = aBoolean.compareTo ( anotherBoolean ); // Instance Method
+int theResult;
+
+theResult = Boolean.compare    ( a, b );           // Static Method
+theResult = aBoolean.compareTo ( anotherBoolean ); // Instance Method
 
 // There are many methods for converting Boolean to Strings and vis versa 
 
