@@ -22,8 +22,11 @@ int value = aCharacter.compareTo ( anotherCharacter ); // Instance Method
 
 // Static Methods
 
-int theValue = Character.digit ( a, radix ); // converts string to boolean
-char theChar  = Character. ( a );           // converts boolean to string 
+int radix;  // an integer signifying the base, usually 2, 8, 10 or 16
+int aDigit; // an integer for a digit ( e.g. 15 == F in Hex )
+
+int  theValue = Character.digit    ( a, radix ); // converts char digit to integer value
+char theChar  = Character.forDigit ( aDigit, radix ); // converts int value of digit to char 
 
 // and Instance Methods
 
