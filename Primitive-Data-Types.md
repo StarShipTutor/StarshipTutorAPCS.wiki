@@ -1,7 +1,8 @@
 ## Variable Declaration and Initialization
 
 ```
-   int i, j, k;
+   boolean theAnswer = true;
+   int i, j, k = 10;
    float x = 1.0f, y = 1.0f;
 
 ```
