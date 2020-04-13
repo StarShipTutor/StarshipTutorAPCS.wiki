@@ -2,7 +2,9 @@ The execution jumps to the case labeled with the matching integer n.
 The switch parameter can be byte, char, int, enum or String.
 
 ```
-switch(int n)
+int caseIndex;
+...
+switch( caseIndex )
 {
    case 1:                         // Start here if n == 1
      // Execute code block #1
