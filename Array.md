@@ -3,12 +3,17 @@
 ## Variable Declaration and Initialization
 
 ```
+// Inline
+
 int[] data = { 1, 2, 3};
 
-or
+// or
+
    int[] data;
    data = new int[] { 1, 2, 3};
-or 
+
+// or 
+
    int[] data;
    data = new int[3];
    data[0] = 1;
