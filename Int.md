@@ -12,13 +12,21 @@ The wrapper class Integer is used to crate an object out of an int.
 There are many useful static and instance methods. Here are a few
 ```
 int a, b;
+int radix; // in integer signifying the base, usually 2, 8, 10 or 16
+
 Integer anInteger, anotherInteger;
 
-int value = Integer.compare   ( int a, int b );   // static method compares two ints
-int value = anInteger.compare ( anotherInteger ); // compares integer values of two Integers
+String aString;
+
+int value = Integer.compare     ( a, b );           // compares two ints a and b
+int value = anInteger.compareTo ( anotherInteger ); // compares integer values of two Integers
 
 
-int value = anInteger.compare ( anotherInteger );
+int value = anInteger.intValue ( ); // returns int value of Integer object
 
+// There are many methods for converting Integers to Strings and vis versa 
+
+int theValue   = Integer.parseInt ( aString , radix ); // converts string to int using the base supplied
+String aString = Integer.toString ( a, radix ); // converts string to int using the base supplied
 
 ```
