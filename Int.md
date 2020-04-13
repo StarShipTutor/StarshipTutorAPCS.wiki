@@ -38,4 +38,4 @@ int value      = anInteger.intValue ( ); // returns int value of Integer object
 String aString = anInteger.toString ();  // returns String of the Integer object
 
 ```
-See the full list at [docs.oracle.com](https://docs.oracle.com/en/java/javase/13/docs/api/java.base/java/lang/Integer.html#decode(java.lang.String))
+See the full list at [docs.oracle.com](https://docs.oracle.com/en/java/javase/13/docs/api/java.base/java/lang/Integer.html)
