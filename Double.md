@@ -15,15 +15,10 @@ double x, y;
 
 Double aDouble, anotherDouble;
 
-String aString;
-
 int value = Double.compare    ( x, y );          // Static Method
 int value = aDouble.compareTo ( anotherDouble ); // Instance Method
 
 // Static Methods
-
-int radix;  // an integer signifying the base, usually 2, 8, 10 or 16
-int aDigit; // an integer for a digit ( e.g. 15 == F in Hex )
 
 int  theValue = Character.digit    ( a, radix ); // converts char digit to integer value
 char theChar  = Character.forDigit ( aDigit, radix ); // converts int value of digit to char 
