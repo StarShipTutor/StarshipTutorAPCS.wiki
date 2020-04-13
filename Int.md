@@ -10,7 +10,7 @@
 The wrapper class Integer is used to crate an object out of an int.
 
 There are many useful static and instance methods. Here are a few
-
+```
 int a, b;
 Integer anInteger, anotherInteger;
 
@@ -20,3 +20,5 @@ int value = anInteger.compare ( anotherInteger ); // compares integer values of 
 
 int value = anInteger.compare ( anotherInteger );
 
+
+```
