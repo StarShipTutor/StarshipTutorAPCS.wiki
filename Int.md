@@ -17,14 +17,14 @@ Integer anInteger, anotherInteger;
 
 String aString;
 
-int value = Integer.compare     ( a, b );           // Static Methode
-int value = anInteger.compareTo ( anotherInteger ); // Instance Methode
+int value = Integer.compare     ( a, b );           // Static Method
+int value = anInteger.compareTo ( anotherInteger ); // Instance Method
 
 
 
 // There are many methods for converting Integers to Strings and vis versa 
 
-// Static Methodes
+// Static Methods
 
 int radix; // in integer signifying the base, usually 2, 8, 10 or 16
 
@@ -32,7 +32,7 @@ int theValue   = Integer.parseInt ( aString , radix ); // converts string to int
 String aString = Integer.toString ( a, radix );        // converts int to string 
 String aString = Integer.toHexString ( a );            // converts int to Hex string 
 
-// and Instance Methodes
+// and Instance Methods
 
 int value      = anInteger.intValue ( ); // returns int value of Integer object
 String aString = anInteger.toString ();  // returns String of the Integer object
