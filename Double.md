@@ -13,20 +13,23 @@ There are many useful static and instance methods. Here are a few
 ```
 double x, y;
 
-Double aDouble, anotherDouble;
+Double aDouble, anotherDouble, pi;
 
 int value = Double.compare    ( x, y );          // Static Method
 int value = aDouble.compareTo ( anotherDouble ); // Instance Method
 
 // Static Methods
 
-int  theValue = Character.digit    ( a, radix ); // converts char digit to integer value
-char theChar  = Character.forDigit ( aDigit, radix ); // converts int value of digit to char 
+String piString = "3.1415926";
+
+pi            = Double.parseDouble ( piString ); // returns a double with value piString
+aDouble       = Double.valueOf     ( piString ); // returns a Double object with value piString
+anotherDouble = Double.valueOf     ( pi );       // returns a Double object with value pi
 
 // and Instance Methods
 
-char theValue  = aCharacter.cahrValue (); // char value of Character object
-String aString = aCharacter.toString ();  // String of the Character value
+double theValue  = aDouble.doubleValue (); // double value of Double object
+String aString   = aDouble.toString ();   // String of the Double value
 
 ```
-See the full list at [docs.oracle.com](https://docs.oracle.com/en/java/javase/13/docs/api/java.base/java/lang/Character.html)
+See the full list at [docs.oracle.com](https://docs.oracle.com/en/java/javase/13/docs/api/java.base/java/lang/Double.html)
