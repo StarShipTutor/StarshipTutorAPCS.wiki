@@ -22,7 +22,7 @@ or
    int[] data = { 1, 20, 3};
    for (int arrayValue : data)
    {
-      System.out.print(" " + arrayValue );
+      System.out.println( arrayValue );
    }
 
 ```
