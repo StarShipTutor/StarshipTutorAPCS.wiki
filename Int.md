@@ -30,6 +30,7 @@ int radix; // in integer signifying the base, usually 2, 8, 10 or 16
 
 int theValue   = Integer.parseInt ( aString , radix ); // converts string to int
 String aString = Integer.toString ( a, radix );        // converts int to string 
+String aString = Integer.toHexString ( a );            // converts int to Hex string 
 
 // or Instance Methodes
 
