@@ -37,4 +37,4 @@ for ( i = 0; i < arrayName.length; i++ )
 
 ## Return
 
-The return keyword is used to indicate the return point from a method. When the return keyword is encountered execution returns to the point where the method was called. If the return keyword is followed by a return value then that value is inserted in the calling code replacing the method call and the statement is evaluated with the return value replacing the return value.
+The return keyword is used to indicate the return point from a method. When the return keyword is encountered execution returns to the point where the method was called. If the return keyword is followed by a return value then that value is inserted in the calling code replacing the method call and the statement is evaluated with the return value replacing the method call.
