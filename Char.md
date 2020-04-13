@@ -22,8 +22,8 @@ int value = aCharacter.compareTo ( anotherCharacter ); // Instance Method
 
 // Static Methods
 
-boolean theValue = Boolean.parseBoolean ( aString ); // converts string to boolean
-String aString   = Boolean.toString ( a );           // converts boolean to string 
+int theValue = Character.digit ( a, radix ); // converts string to boolean
+char theChar  = Character. ( a );           // converts boolean to string 
 
 // and Instance Methods
 
