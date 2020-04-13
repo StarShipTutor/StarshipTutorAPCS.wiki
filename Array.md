@@ -28,9 +28,9 @@ or
 ## Some Useful Static Methods
 ```
 import java.util.Arrays;
-
-boolean Arrays.equals   ( anArray, anotherArray );
-int[]   Arrays.copyOf   ( int[] anArray, newLength);
+boolean Arrays.equals   ( anArray, anotherArray );   // numerically
+boolean Arrays.compare  ( anArray, anotherArray );   // lexicographically
+int[]   Arrays.copyOf   ( int[] anArray, newLength); // copy with pad or truncate to newLength
 String  Arrays.toString ( anArray );
 
 // Search and Sort
@@ -38,6 +38,5 @@ String  Arrays.toString ( anArray );
 int index = Arrays.binarySearch​ ( int[] anArray, int key);  // search
             Arrays.sort​         ( int[] anArray );          // sort
 
-
 ```
-
+See the full list at [docs.oracle.com](https://docs.oracle.com/en/java/javase/13/docs/api/java.base/java/util/Arrays.html)
