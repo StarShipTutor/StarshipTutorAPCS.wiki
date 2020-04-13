@@ -60,13 +60,32 @@ public static void main(String[] args)
          }
 
          // Some more code
+
       } // End aMethod
 
    } // End class TheClass ()
 
+   // Begin main () code
+
    TheClass anObject = new TheClass();
 
    System.out.println ( anObject.aMethod () );
+
+/*
+*   When the return statement is encounter execution jumps back
+*   to where the method call was made and the return value is inserted
+*   where the call was made and the statement evaluation continues.
+*
+*   i.e
+*   
+*   System.out.println ( anObject.aMethod () );
+*   
+*   becomes 
+*   
+*   System.out.println ( "the return text" );
+*   
+*   and println is called with the returned string
+*/
 
 } // End main ()
 
