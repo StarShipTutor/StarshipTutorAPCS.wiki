@@ -29,8 +29,8 @@ String aString   = Boolean.toString ( a );           // converts boolean to stri
 
 // and Instance Methods
 
-boolean theValue = aBoolean.booleanValue ( ); // returns boolean value of Boolean object
-String aString   = aBoolean.toString ();      // returns String of the Boolean object
+boolean theValue = aBoolean.booleanValue ( ); // boolean value of Boolean object
+String aString   = aBoolean.toString ();      // String of the Boolean object
 
 ```
-See the full list at [docs.oracle.com](https://docs.oracle.com/en/java/javase/13/docs/api/java.base/java/lang/Integer.html)
+See the full list at [docs.oracle.com](https://docs.oracle.com/en/java/javase/13/docs/api/java.base/java/lang/Boolean.html)
