@@ -6,6 +6,12 @@
    int i, j, k;              // Declare more than one of the same type
    float x = 1.0f, y;        // You can mix initializations 
 
+   i = j = k = 10;           // You can do multiple identical initializations
+
+   // I strongly recommend separating declarations and initializations
+   // into a decelerations only block with initialization happening 
+   // just before first use
+
 ```
 
 ## Special Purpose Data Types
