@@ -16,9 +16,10 @@ char a, b;
 Character aCharacter, anotherCharacter;
 
 String aString;
+int theResult;
 
-int value = Character.compare    ( a, b );             // Static Method
-int value = aCharacter.compareTo ( anotherCharacter ); // Instance Method
+theResult = Character.compare    ( a, b );             // Static Method
+theResult = aCharacter.compareTo ( anotherCharacter ); // Instance Method
 
 // Static Methods
 
