@@ -20,6 +20,10 @@ int[] data = { 1, 2, 3};
    data[1] = 2;
    data[2] = 3;
 
+// length is a predefined and maintain parameter
+
+   int theArrayLength = data.length;
+
 // Arrays are Iterable
 
    int[] data = { 1, 2, 3};
