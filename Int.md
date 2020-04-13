@@ -18,7 +18,7 @@ Integer anInteger, anotherInteger;
 String aString;
 
 int value = Integer.compare     ( a, b );           // Static Methode
-int value = anInteger.compareTo ( anotherInteger ); // Instance Methodes
+int value = anInteger.compareTo ( anotherInteger ); // Instance Methode
 
 
 
