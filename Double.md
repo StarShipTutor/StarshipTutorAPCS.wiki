@@ -28,8 +28,14 @@ anotherDouble = Double.valueOf     ( pi );       // returns a Double object with
 
 // and Instance Methods
 
-double theValue  = aDouble.doubleValue (); // double value of Double object
-String aString   = aDouble.toString ();   // String of the Double value
+double theValue;
+boolean theAnswer;
+
+theValue  = aDouble.doubleValue (); // double value of Double object
+theAnswer = aDouble.isInfinite (); // true if value is infinite
+theAnswer = aDouble.isNAN ();      // true if value is Not A Number
+
+String aString = aDouble.toString (); // String of the Double value
 
 ```
 See the full list at [docs.oracle.com](https://docs.oracle.com/en/java/javase/13/docs/api/java.base/java/lang/Double.html)
