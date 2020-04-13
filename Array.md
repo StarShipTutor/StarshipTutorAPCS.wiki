@@ -3,8 +3,6 @@
 ## Variable Declaration and Initialization
 
 ```
-import java.util.Arrays;
-
 int[] data = { 1, 2, 3};
 
 or
@@ -26,3 +24,20 @@ or
    }
 
 ```
+
+## Some Useful Static Methods
+```
+import java.util.Arrays;
+
+boolean Arrays.equals   ( anArray, anotherArray );
+int[]   Arrays.copyOf   ( int[] anArray, newLength);
+String  Arrays.toString ( anArray );
+
+// Search and Sort
+
+int index = Arrays.binarySearch​ ( int[] anArray, int key);  // search
+            Arrays.sort​         ( int[] anArray );          // sort
+
+
+```
+
