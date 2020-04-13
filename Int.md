@@ -17,8 +17,8 @@ Integer anInteger, anotherInteger;
 
 String aString;
 
-int value = Integer.compare     ( a, b );           // compares two ints a and b
-int value = anInteger.compareTo ( anotherInteger ); // compares integer values of two Integers
+int value = Integer.compare     ( a, b );           // Static Methode
+int value = anInteger.compareTo ( anotherInteger ); // Instance Methodes
 
 
 
@@ -32,7 +32,7 @@ int theValue   = Integer.parseInt ( aString , radix ); // converts string to int
 String aString = Integer.toString ( a, radix );        // converts int to string 
 String aString = Integer.toHexString ( a );            // converts int to Hex string 
 
-// or Instance Methodes
+// and Instance Methodes
 
 int value      = anInteger.intValue ( ); // returns int value of Integer object
 String aString = anInteger.toString ();  // returns String of the Integer object
