@@ -49,8 +49,17 @@ public static void main(String[] args)
       public String aMethod ()
       {
 
-         return ( "the return text" );
+         // Some code
 
+         if ( something == true ) 
+         {
+             // When return is encountered anywhere in the code
+             // execution jumps to the end of the enclosing method
+
+             return ( "the return text" );
+         }
+
+         // Some more code
       } // End aMethod
 
    } // End class TheClass ()
