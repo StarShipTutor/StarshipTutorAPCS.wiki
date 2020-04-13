@@ -20,8 +20,6 @@ String aString;
 int value = Character.compare    ( a, b );             // Static Method
 int value = aCharacter.compareTo ( anotherCharacter ); // Instance Method
 
-// There are many methods for converting Boolean to Strings and vis versa 
-
 // Static Methods
 
 boolean theValue = Boolean.parseBoolean ( aString ); // converts string to boolean
