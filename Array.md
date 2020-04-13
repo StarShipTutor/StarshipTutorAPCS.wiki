@@ -20,7 +20,7 @@ or
    int[] data = { 1, 2, 3};
    for (int arrayValue : data)
    {
-      System.out.println( arrayValue );
+      System.out.println ( arrayValue );
    }
 
 ```
