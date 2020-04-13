@@ -15,8 +15,10 @@ double x, y;
 
 Double aDouble, anotherDouble, pi;
 
-int value = Double.compare    ( x, y );          // Static Method
-int value = aDouble.compareTo ( anotherDouble ); // Instance Method
+int theResult;
+
+theResult = Double.compare    ( x, y );          // Static Method
+theResult = aDouble.compareTo ( anotherDouble ); // Instance Method
 
 // Static Methods
 
