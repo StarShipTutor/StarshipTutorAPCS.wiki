@@ -16,11 +16,10 @@ int a, b;
 Integer anInteger, anotherInteger;
 
 String aString;
+int theResult;
 
-int value = Integer.compare     ( a, b );           // Static Method
-int value = anInteger.compareTo ( anotherInteger ); // Instance Method
-
-
+theResult = Integer.compare     ( a, b );           // Static Method
+theResult = anInteger.compareTo ( anotherInteger ); // Instance Method
 
 // There are many methods for converting Integers to Strings and vis versa 
 
