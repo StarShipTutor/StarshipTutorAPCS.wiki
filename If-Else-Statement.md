@@ -2,6 +2,8 @@ The code block is executed if the () contains a statement that evaluates to the 
 The statements can be chained with additional 'else' or 'else if' key words.
 
 ```
+   int n;
+   ...
    if (n == 1) 
    {
     // Execute code block #1
