@@ -25,7 +25,7 @@ int value = anInteger.compareTo ( anotherInteger ); // compares integer values o
 
 // There are many methods for converting Integers to Strings and vis versa 
 
-// or Static Méthodes
+// or Static Methodes
 
 int theValue   = Integer.parseInt ( aString , radix ); // converts string to int using the base supplied
 String aString = Integer.toString ( a, radix ); // converts string to int using the base supplied
