@@ -1,10 +1,10 @@
 ## Variable Declaration and Initialization
 
 ```
-   boolean theAnswer = true;
-   char c = 'H';
-   int i, j, k = 10;
-   float x = 1.0f, y = 1.0f;
+   boolean theAnswer = true; // Declare and initialize at once
+   char c            = 'H';  // Declare and initialize at once
+   int i, j, k;              // Declare more than one of the same type
+   float x = 1.0f, y;        // You can mix initializations 
 
 ```
 
