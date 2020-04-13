@@ -30,7 +30,7 @@ or
 import java.util.Arrays;
 boolean Arrays.equals   ( anArray, anotherArray );   // numerically
 boolean Arrays.compare  ( anArray, anotherArray );   // lexicographically
-int[]   Arrays.copyOf   ( int[] anArray, newLength); // copy with pad or truncate to newLength
+int[]   Arrays.copyOf   ( int[] anArray, newLength); // copy with pad or truncate
 String  Arrays.toString ( anArray );
 
 // Search and Sort
