@@ -19,7 +19,7 @@ or
 
 // Arrays are Iterable
 
-   int[] data = { 1, 20, 3};
+   int[] data = { 1, 2, 3};
    for (int arrayValue : data)
    {
       System.out.println( arrayValue );
