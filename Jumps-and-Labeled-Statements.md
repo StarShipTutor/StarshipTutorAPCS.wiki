@@ -40,17 +40,25 @@ for ( i = 0; i < arrayName.length; i++ )
 The return keyword is used to indicate the return point from a method. When the return keyword is encountered execution returns to the point where the method was called. If the return keyword is followed by a return value then that value is inserted in the calling code replacing the method call and the statement is evaluated with the return value replacing the method call.
 
 ```
-
-System.out.println ( anObject.aMethod () );
-
-pubic class aClass ()
+ 
+public static void main(String[] args)
 {
-
-   public String aMethod ()
+   pubic class TheClass ()
    {
 
-   } // End aMethod
+      public String aMethod ()
+      {
 
-} // End class aClass ()
+         return ( "the return text" );
+
+      } // End aMethod
+
+   } // End class TheClass ()
+
+   TheClass anObject = new TheClass();
+
+   System.out.println ( anObject.aMethod () );
+
+} // End main ()
 
 ```
