@@ -3,13 +3,26 @@
 ## Variable Declaration and Initialization
 
 ```
-   int[] data = { x + 1, x + 2, x + 3};
+import java.util.Arrays;
+
+int[] data = { 1, 2, 3};
+
 or
    int[] data;
-   data = new int[] { x + 1, x + 2, x + 3};
+   data = new int[] { 1, 2, 3};
 or 
    int[] data;
-   data = new int[5];
-   data = { x + 1, x + 2, x + 3};
+   data = new int[3];
+   data[0] = 1;
+   data[1] = 2;
+   data[2] = 3;
+
+// Arrays are Iterable
+
+   int[] data = { 1, 20, 3};
+   for (int arrayValue : data)
+   {
+      System.out.print(" " + arrayValue );
+   }
 
 ```
