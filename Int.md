@@ -27,14 +27,14 @@ theResult = anInteger.compareTo ( anotherInteger ); // Instance Method
 
 int radix; // in integer signifying the base, usually 2, 8, 10 or 16
 
-int theValue   = Integer.parseInt ( aString , radix ); // converts string to int
-String aString = Integer.toString ( a, radix );        // converts int to string 
-String aString = Integer.toHexString ( a );            // converts int to Hex 
+a       = Integer.parseInt ( aString , radix ); // converts string to int
+aString = Integer.toString ( a, radix );        // converts int to string 
+aString = Integer.toHexString ( a );            // converts int to Hex 
 
 // and Instance Methods
 
-int value      = anInteger.intValue ( ); // returns int value of Integer object
-String aString = anInteger.toString ();  // returns String of the Integer object
+a       = anInteger.intValue ( ); // returns int value of Integer object
+aString = anInteger.toString ();  // returns String of the Integer object
 
 ```
 See the full list at [docs.oracle.com](https://docs.oracle.com/en/java/javase/13/docs/api/java.base/java/lang/Integer.html)
