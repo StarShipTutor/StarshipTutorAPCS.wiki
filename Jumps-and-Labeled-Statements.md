@@ -72,9 +72,9 @@ public static void main(String[] args)
    System.out.println ( anObject.aMethod () );
 
 /*
-*   When the return statement is encounter execution jumps back
-*   to where the method call was made and the return value is inserted
-*   where the call was made and the statement evaluation continues.
+*   When the return statement is encountered inside aMethod ()
+*   execution jumps back to where the method call was made.
+*   The return value is inserted and the statement evaluation continues.
 *
 *   i.e
 *   
