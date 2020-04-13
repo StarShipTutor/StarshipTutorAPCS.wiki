@@ -30,7 +30,7 @@ The continue keyword causes execution to jump to the end of the innermost while,
 numberOfEvens = 0;
 for ( i = 0; i < arrayName.length; i++ )
 {
-   if ( arrayName[i] % 2 != 0 ) continue;
+   if ( arrayName[i] % 2 != 0 ) continue; // Not an even number
    numberOfEvens++;
 } / End for loop
 ```
