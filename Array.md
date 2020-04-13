@@ -20,7 +20,7 @@ int[] data = { 1, 2, 3};
    data[1] = 2;
    data[2] = 3;
 
-// length is a predefined and maintain parameter
+// length is a predefined parameter
 
    int theArrayLength = data.length;
 
