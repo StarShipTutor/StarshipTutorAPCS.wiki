@@ -20,20 +20,17 @@ String aString;
 int value = Boolean.compare    ( a, b );           // Static Method
 int value = aBoolean.compareTo ( anotherBoolean ); // Instance Method
 
-// There are many methods for converting Integers to Strings and vis versa 
+// There are many methods for converting Boolean to Strings and vis versa 
 
 // Static Methods
 
-int radix; // in integer signifying the base, usually 2, 8, 10 or 16
-
-int theValue   = Integer.parseInt ( aString , radix ); // converts string to int
-String aString = Integer.toString ( a, radix );        // converts int to string 
-String aString = Integer.toHexString ( a );            // converts int to Hex string 
+boolean theValue = Boolean.parseBoolean ( aString ); // converts string to boolean
+String aString   = Boolean.toString ( a );           // converts boolean to string 
 
 // and Instance Methods
 
-int value      = anInteger.intValue ( ); // returns int value of Integer object
-String aString = anInteger.toString ();  // returns String of the Integer object
+boolean theValue = aBoolean.booleanValue ( ); // returns boolean value of Boolean object
+String aString   = aBoolean.toString ();      // returns String of the Boolean object
 
 ```
 See the full list at [docs.oracle.com](https://docs.oracle.com/en/java/javase/13/docs/api/java.base/java/lang/Integer.html)
