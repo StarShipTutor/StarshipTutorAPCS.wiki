@@ -2,6 +2,7 @@
 
 ```
    boolean theAnswer = true;
+   char c = 'H';
    int i, j, k = 10;
    float x = 1.0f, y = 1.0f;
 
