@@ -6,14 +6,14 @@ The statements can be chained with additional 'else' or 'else if' key words.
    ...
    if (n == 1) 
    {
-    // Execute code block #1
+    // Execute this code block
    }
    else if (n == 2)
    {
-    // Execute code block #2
+    // Execute this code block
    }
    else
    {
-    // If all else fails, execute block #4
+    // If all else fails, execute this code block 
    };
 ```
