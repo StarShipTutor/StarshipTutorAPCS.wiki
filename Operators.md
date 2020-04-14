@@ -56,15 +56,15 @@ Divide Equals  : /=   : x /= 2; The same as x = x / 2;
 Mod Equals     : %=   : x %= 2; The same as x = x % 2;
 ```
 ## Special Operators
+
+### Increment Operator
+
 ```
-
-Increment Operator
-
 ++i : the same as i = i + 1;
 i++ : First use the value of i, then set i = i + 1;
-
-Decrement Operator
-
+```
+### Decrement Operator
+```
 --i : the same as i = i - 1;
 i-- : First use the value of i, then set i = i - 1;
 
