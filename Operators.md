@@ -48,7 +48,7 @@ Less than or equal to    : <=
 ```
 ## Assignment Operators
 ```
-Equals         :  =   : x  = 2; stores the value 2 in the variable x
+Equals         :  =   : x  = 2; Stores the value 2 in the variable x
 Plus Equals    : +=   : x += 2; The same as x = x + 2;
 Minus Equals   : -=   : x -= 2; The same as x = x - 2;
 Times Equals   : *=   : x *= 2; The same as x = x * 2;
@@ -57,11 +57,43 @@ Mod Equals     : %=   : x %= 2; The same as x = x % 2;
 ```
 ## Special Operators
 ```
+
+Increment Operator
+
 ++i : the same as i = i + 1;
 i++ : First use the value of i, then set i = i + 1;
 
+Decrement Operator
+
 --i : the same as i = i - 1;
 i-- : First use the value of i, then set i = i - 1;
+
+Ternary Operator
+
+The ternary operator is a short hand for an if statement.
+It takes the form : A ? B : C
+
+A is an expression that evaluates to a boolean
+B and C are expressions that evaluate to the return type for the expression
+
+For example : 
+
+int aNumber = 5 > 10 ? 1 : 2;
+
+sets aNumber to 1
+
+So the ternary operator is an inline function equivalent to : 
+
+if ( A )
+{
+   Return ( B );
+}
+else
+{
+   Return ( C );
+}
+
+
 
 ```
 
