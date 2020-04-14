@@ -1,4 +1,4 @@
-See [tutorialspoint.com](https://www.tutorialspoint.com/data_structures_algorithms/quick_sort_algorithm.htm)
+See also [tutorialspoint.com](https://www.tutorialspoint.com/data_structures_algorithms/quick_sort_algorithm.htm)
 
 ## Concept
 
