@@ -9,7 +9,7 @@
 
 ## Wrapper Class - Boolean
 
-The wrapper class Boolean is used to crate an object out of a boolean.
+The wrapper class **Boolean** is used to crate an object out of a **boolean**.
 
 There are many useful static and instance methods. Here are a few
 ```
