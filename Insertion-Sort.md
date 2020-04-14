@@ -2,3 +2,48 @@ See also [tutorialspoint.com](https://www.tutorialspoint.com/data_structures_alg
 
 ## Concept
 
+Assume an array of N items X[0] ... X[N - 1]
+Divide the array into a lower sorted part and an upper unsorted part delimited by : 
+
+sortedSubarray[] = X[0] ... X[largestSortedIndex] 
+unsortedSubarray[] = X[largestSortedIndex + 1] ... X[N - 1]
+
+Insert X[largestSortedIndex + 1] into sortedSubarray[]
+
+Scan sortedSubarray[] to find insertLocationIndex
+
+temp = X[largestSortedIndex + 1];
+Move elements from X[insertLocationIndex] to X[largestSortedIndex] up one
+
+X[insertLocationIndex] = temp;
+largestSortedIndex++;
+
+At the end of N - 1 scans the array is sorted
+
+## Algoritm
+```
+int[] X; 
+int i, j, indexOfSmallestX;
+
+for ( i = 0; i < X.length; i++ )
+{
+   indexOfSmallestX = i;
+   for ( j = i + 1; j < X.length; j++ )
+   {
+       if (X[j] < X[indexOfSmallest] )
+       {
+          indexOfSmallestX = j; 
+       }
+    } // End for ( j )
+
+   temp = X[i];
+   X[i] = X[indexOfSmallest];
+   X[indexOfSmallest] = temp;
+
+}  // End for ( i )
+
+```
+
+## Java Code
+
+
