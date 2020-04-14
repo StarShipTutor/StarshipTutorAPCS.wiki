@@ -1,5 +1,5 @@
-## Primitive Data Type - boolean : [docs.oracle.com](https://docs.oracle.com/en/java/javase/13/docs/api/java.base/java/lang/Boolean.html)
-
+## boolean : [docs.oracle.com](https://docs.oracle.com/en/java/javase/13/docs/api/java.base/java/lang/Boolean.html)
+### Primitive Data Type - boolean
 * Contains - true or false
 * Default - false
 * Size - 1 bit
