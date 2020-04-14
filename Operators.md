@@ -60,12 +60,12 @@ Mod Equals     : %=   : x %= 2; The same as x = x % 2;
 ### Increment Operator
 
 ```
-++i : the same as i = i + 1;
+++i : First set i = i + 1; then use the updated value of i
 i++ : First use the value of i, then set i = i + 1;
 ```
 ### Decrement Operator
 ```
---i : the same as i = i - 1;
+--i : First set i = i - 1; then use the updated value of i
 i-- : First use the value of i, then set i = i - 1;
 ```
 ### Ternary Operator
