@@ -6,19 +6,19 @@ See also [tutorialspoint.com](https://www.tutorialspoint.com/data_structures_alg
 
 Divide the array into a lower sorted part and an upper unsorted part delimited by : 
 
-sortedSubarray[] = X[0] ... X[largestSortedIndex]
+sortedSubarray[] = theArray[0] ... theArray[largestSortedIndex]
 
-unsortedSubarray[] = X[largestSortedIndex + 1] ... X[N - 1]
+unsortedSubarray[] = theArray[largestSortedIndex + 1] ... theArray[N - 1]
 
-**Goal** : Insert X[largestSortedIndex + 1] into sortedSubarray[]
+**Goal** : Insert theArray[largestSortedIndex + 1] into sortedSubarray[]
 
 Scan sortedSubarray[] to find insertLocationIndex
 
-temp = X[largestSortedIndex + 1];
+temp = theArray[largestSortedIndex + 1];
 
-Move elements from X[insertLocationIndex] to X[largestSortedIndex] up one
+Move elements from theArray[insertLocationIndex] to theArray[largestSortedIndex] up one
 
-X[insertLocationIndex] = temp;
+theArray[insertLocationIndex] = temp;
 largestSortedIndex++;
 
 At the end of N - 1 scans the array is sorted
