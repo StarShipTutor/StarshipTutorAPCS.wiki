@@ -1,3 +1,5 @@
+See [tutorialspoint.com](https://www.tutorialspoint.com/data_structures_algorithms/selection_sort_algorithm.htm)
+
 ## Concept
 
 Assume an array of N items X[0] ... X[N - 1]
