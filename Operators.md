@@ -55,13 +55,9 @@ Times Equals   : *=   : x *= 2; The same as x = x * 2;
 Divide Equals  : /=   : x /= 2; The same as x = x / 2;
 Mod Equals     : %=   : x %= 2; The same as x = x % 2;
 ```
-## Relational Operators
+## Special Operators
 ```
-equal to                 : ==
-not equal to             : !=
-greater than             :  >
-less than                :  <
-greater than or equal to : >=
-less than or equal to    : <=
+++i and i++  
+--i and i-- 
 ```
 
