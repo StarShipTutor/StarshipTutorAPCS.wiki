@@ -19,7 +19,10 @@ temp = theArray[largestSortedIndex + 1];
 Move elements from theArray[insertLocationIndex] to theArray[largestSortedIndex] up one
 
 theArray[insertLocationIndex] = temp;
+
 largestSortedIndex++;
+
+Repeat
 
 At the end of N - 1 scans the array is sorted
 
