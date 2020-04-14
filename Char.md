@@ -9,7 +9,7 @@
 
 ## Wrapper Class - Character
 
-The wrapper class Character is used to crate an object out of a char.
+The wrapper class **Character** is used to crate an object out of a **char**.
 
 There are many useful static and instance methods. Here are a few
 ```
