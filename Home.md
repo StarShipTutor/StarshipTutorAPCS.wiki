@@ -22,6 +22,13 @@
 
 ### Sorting & Searching
 
+* [Selection Sort](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Array)
+* [Insertion Sort](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Stack)
+* [Merge Sort](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Queue)
+* [Quick Sort](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Queue)
+
+* [Sequential Search](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Queue)
+* [Binary Search](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Queue)
 
 ### AP CS Coding Examples
 
