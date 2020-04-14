@@ -46,7 +46,7 @@ for (
 
    // scan sorted subarray for insertion location of tempValue
 
-   tempValue = theArray[largestSortedIndex + 1];
+   tempValue = theArray[largestSortedIndex + 1]; // requires more than one element
    for ( 
           insertLocationIndex = 0;
           insertLocationIndex < largestSortedIndex;
