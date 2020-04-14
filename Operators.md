@@ -22,6 +22,8 @@ Subtraction    : x - y == 5
 Multiplication : x * y == 14
 Division       : x / y == 3 (Integer division truncates to the lower integer)
 Modulus        : x % y == 1 (gives the remainder when 7 is divided by 2)
+
+Note : if x or y is a String + is concatenation
 ```
 ## Logical Operators
 
