@@ -9,7 +9,7 @@
 
 ## Wrapper Class - Double
 
-The wrapper class Double is used to crate an object out of a double.
+The wrapper class **Double** is used to crate an object out of a **double**.
 
 There are many useful static and instance methods. Here are a few
 ```
