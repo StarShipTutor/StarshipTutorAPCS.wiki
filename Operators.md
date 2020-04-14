@@ -14,7 +14,7 @@ Operations in an expression are performed highest first, from left to right, exc
 1. =, +=, -=, *=, /=, %=
 
 ## Arithmetic
-
+```
 If x = 7 and y = 2 then
 
 * Addition:       x + y = 9 
@@ -22,7 +22,7 @@ If x = 7 and y = 2 then
 * Multiplication:   x*y = 14
 * Division:         x/y = 3 (Integer division truncates the answer to the lower integer)
 * Modulus:          x%y = 1 (gives the remainder when 7 is divided by 2)
-
+```
 ## Logical
 
 * NOT: !
