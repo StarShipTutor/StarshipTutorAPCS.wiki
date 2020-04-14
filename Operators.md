@@ -86,11 +86,11 @@ So the ternary operator is an inline function equivalent to :
 
 if ( A )
 {
-   Return ( B );
+   return ( B ); // If A == true return B
 }
 else
 {
-   Return ( C );
+   return ( C ); // If A == false return C 
 }
 
 
