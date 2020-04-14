@@ -9,7 +9,7 @@
 
 ## Wrapper Class - Integer
 
-The wrapper class Integer is used to crate an object out of an int.
+The wrapper class **Integer** is used to crate an object out of an **int**.
 
 There are many useful static and instance methods. Here are a few
 ```
