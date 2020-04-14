@@ -2,14 +2,14 @@ See also [tutorialspoint.com](https://www.tutorialspoint.com/data_structures_alg
 
 ## Concept
 
-Assume an array of N items X[0] ... X[N - 1]
+**Assume** an array of N items X[0] ... X[N - 1]
 Divide the array into a lower sorted part and an upper unsorted part delimited by : 
 
 sortedSubarray[] = X[0] ... X[largestSortedIndex]
 
 unsortedSubarray[] = X[largestSortedIndex + 1] ... X[N - 1]
 
-Insert X[largestSortedIndex + 1] into sortedSubarray[]
+**Goal** : Insert X[largestSortedIndex + 1] into sortedSubarray[]
 
 Scan sortedSubarray[] to find insertLocationIndex
 
