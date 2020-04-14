@@ -44,6 +44,8 @@ for (
     )
 {
 
+   // scan sorted subarray for insertion location of tempValue
+
    tempValue = theArray[largestSortedIndex + 1];
    for ( 
           insertLocationIndex = 0;
@@ -59,12 +61,16 @@ for (
        {
           insertLocationIndex++; 
        } // End While
-     
+
+        // Shuffle up array values to make room for insertion of tempValue
+
        for ( int i = largestSortedIndex + 1; i > largestSortedIndex; i--)
        {
           theArray[i + 1] = theArray[i]; 
 
        } // End for ( i )
+
+       theArray[insertLocationIndex] = tempValue; // Do the insertion
 
     } // End for ( insertLocationIndex )
 
