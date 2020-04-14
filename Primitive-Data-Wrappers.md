@@ -7,14 +7,14 @@ For each of the eight primitive data types there are predefined wrapper classes 
 ### Special Purpose Data Types
 
 * [boolean](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Boolean) : [docs.oracle.com](https://docs.oracle.com/en/java/javase/13/docs/api/java.base/java/lang/Boolean.html)
-* [char](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Char)
+* [char](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Char) : [docs.oracle.com](https://docs.oracle.com/en/java/javase/13/docs/api/java.base/java/lang/Character.html)
 
 ### Integer Data Types
 
-* [byte](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Byte)
-* [short](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Short)
-* [int](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Int)
-* [long](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Long)
+* [byte](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Byte) : [docs.oracle.com](https://docs.oracle.com/en/java/javase/13/docs/api/java.base/java/lang/Byte.html)
+* [short](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Short) : [docs.oracle.com](https://docs.oracle.com/en/java/javase/13/docs/api/java.base/java/lang/Short.html)
+* [int](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Int) : [docs.oracle.com](https://docs.oracle.com/en/java/javase/13/docs/api/java.base/java/lang/Integer.html)
+* [long](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Long) : [docs.oracle.com](https://docs.oracle.com/en/java/javase/13/docs/api/java.base/java/lang/Long.html)
 
 
 ### Floating Point Data Types
