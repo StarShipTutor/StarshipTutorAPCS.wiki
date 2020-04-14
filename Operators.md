@@ -3,16 +3,16 @@
 ### Operator Precidence
 
 Operations in an expression are performed highest first, from left to right, except for row 1), the unitary operators, and row 8), the assignment operators that or evaluated from right to left. Parentheses () are used to clarify or alter the order of evaluation. 
-
-1. !, ++, --
-1. *, /, %
-1. +, -
-1. <, >, <=, >=
-1. ==, !=
-1. &&
-1. ||
-1. =, +=, -=, *=, /=, %=
-
+```
+1) !, ++, --
+2) *, /, %
+3) +, -
+4) <, >, <=, >=
+5) ==, !=
+6) &&
+7) ||
+8) =, +=, -=, *=, /=, %=
+```
 ## Arithmetic Operators
 ```
 If x = 7 and y = 2 then
