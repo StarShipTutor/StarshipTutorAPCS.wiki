@@ -14,11 +14,11 @@ unsortedSubarray[] = theArray[largestSortedIndex + 1] ... theArray[N - 1]
 
 Scan sortedSubarray[] to find insertLocationIndex
 
-temp = theArray[largestSortedIndex + 1];
+tempValue = theArray[largestSortedIndex + 1];
 
 Move elements from theArray[insertLocationIndex] to theArray[largestSortedIndex] up one
 
-theArray[insertLocationIndex] = temp;
+theArray[insertLocationIndex] = tempValue;
 
 largestSortedIndex++;
 
@@ -28,19 +28,33 @@ At the end of N - 1 scans the array is sorted
 
 ## Algoritm
 ```
-int[] X; 
-int i, j, indexOfSmallestX;
+// Variables for Data Values
 
-for ( i = 0; i < X.length; i++ )
+int[] theArray; 
+int tempValue;
+
+// Variables for Array indexes
+
+int largestSortedIndex, insertLocationIndex;
+
+for ( largestSortedIndex = 0; largestSortedIndex < theArray.length; largestSortedIndex ++ )
 {
-   indexOfSmallestX = i;
-   for ( j = i + 1; j < X.length; j++ )
+
+   tempValue = theArray[largestSortedIndex + 1];
+   for ( insertLocationIndex = 0; insertLocationIndex < largestSortedIndex; insertLocationIndex++ )
    {
-       if (X[j] < X[indexOfSmallest] )
+       while ( theArray[insertLocationIndex] < tempValue && insertLocationIndex < largestSortedIndex )
        {
-          indexOfSmallestX = j; 
-       }
-    } // End for ( j )
+          insertLocationIndex++; 
+       } // End While
+     
+       for ( int i = largestSortedIndex + 1; i > largestSortedIndex; i--)
+       {
+          theArray[i + 1] = theArray[i]; 
+
+       } // End for ( i )
+
+    } // End for ( insertLocationIndex )
 
    temp = X[i];
    X[i] = X[indexOfSmallest];
