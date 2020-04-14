@@ -37,13 +37,25 @@ int tempValue;
 
 int largestSortedIndex, insertLocationIndex;
 
-for ( largestSortedIndex = 0; largestSortedIndex < theArray.length; largestSortedIndex ++ )
+for ( 
+       largestSortedIndex = 0; 
+       largestSortedIndex < theArray.length;
+       largestSortedIndex ++
+    )
 {
 
    tempValue = theArray[largestSortedIndex + 1];
-   for ( insertLocationIndex = 0; insertLocationIndex < largestSortedIndex; insertLocationIndex++ )
+   for ( 
+          insertLocationIndex = 0;
+          insertLocationIndex < largestSortedIndex;
+          insertLocationIndex++
+       )
    {
-       while ( theArray[insertLocationIndex] < tempValue && insertLocationIndex < largestSortedIndex )
+       while (
+                theArray[insertLocationIndex] < tempValue
+                &&
+                insertLocationIndex < largestSortedIndex
+             )
        {
           insertLocationIndex++; 
        } // End While
