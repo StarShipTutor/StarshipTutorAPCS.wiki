@@ -4,21 +4,23 @@ For each of the eight primitive data types there are predefined wrapper classes 
 
 ### The Primitive Data Wrappers
 
-### Special Types
+### Special Purpose Data Types
 
-* Boolean
-* Character
+* [boolean](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Boolean)
+* [char](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Char)
 
-### Integer Types
+### Integer Data Types
 
-* Byte
-* Short
-* Integer
-* Long
+* [byte](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Byte)
+* [short](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Short)
+* [int](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Int)
+* [long](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Long)
 
-### Floating Point Types
 
-* Float
-* Double
+### Floating Point Data Types
+
+* [float](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Float)
+* [double](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Double)
+
 
 ## Autoboxing and Unboxing
