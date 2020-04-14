@@ -31,9 +31,12 @@ OR  : ||
 ```
 ## Relational Operators
 ```
-NOT: !
-AND: &&
-OR:  ||
+equal to                 : ==
+not equal to             : !=
+greater than             :  >
+less than                :  <
+greater than or equal to : >=
+less than or equal to    : <=
 ```
 ## Operator Precidence
 
