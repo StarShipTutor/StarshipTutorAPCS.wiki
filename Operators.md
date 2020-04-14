@@ -2,6 +2,8 @@
 
 ### Operator Precidence
 
+Opperations in an expression are performed highest first from left to right, except for row 1), the unitary operators, and row 8), the assignment operators that or evaluated from right to left. 
+
 1. !, ++, --
 1. *, /, %
 1. +, -
