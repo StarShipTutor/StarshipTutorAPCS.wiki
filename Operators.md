@@ -17,19 +17,25 @@ Operations in an expression are performed highest first, from left to right, exc
 ```
 If x = 7 and y = 2 then
 
-Addition       : x + y = 9 
-Subtraction    : x - y = 5
-Multiplication : x * y = 14
-Division       : x / y = 3 (Integer division truncates to the lower integer)
-Modulus        : x % y = 1 (gives the remainder when 7 is divided by 2)
+Addition       : x + y == 9 
+Subtraction    : x - y == 5
+Multiplication : x * y == 14
+Division       : x / y == 3 (Integer division truncates to the lower integer)
+Modulus        : x % y == 1 (gives the remainder when 7 is divided by 2)
 ```
 ## Logical Operators
+
+Logical operators evaluate to a boolean ( true or false )
+
 ```
 NOT : !
 AND : &&
 OR  : ||
 ```
 ## Relational Operators
+
+Relational operators evaluate to a boolean ( true or false )
+
 ```
 Equal to                 : ==
 Not equal to             : !=
