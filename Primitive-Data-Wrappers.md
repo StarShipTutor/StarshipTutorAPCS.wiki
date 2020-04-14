@@ -24,3 +24,7 @@ For each of the eight primitive data types there are predefined wrapper classes 
 
 
 ## Autoboxing and Unboxing
+
+In many cases the Java compiler will convert a primitive variable into an object and back again as needed. The process of wrapping a primitive is called **boxing** and unwrapping is called **unboxing**. Java's automatic handling of this is called **Autoboxing**. 
+
+Most of the time this happens without the programer needing to notice or worry about it.
