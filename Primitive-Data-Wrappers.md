@@ -19,8 +19,8 @@ For each of the eight primitive data types there are predefined wrapper classes 
 
 ### Floating Point Data Types
 
-* [float](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Float)
-* [double](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Double)
+* [float](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Float) : [docs.oracle.com](https://docs.oracle.com/en/java/javase/13/docs/api/java.base/java/lang/Float.html)
+* [double](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Double) : [docs.oracle.com](https://docs.oracle.com/en/java/javase/13/docs/api/java.base/java/lang/Double.html)
 
 
 ## Autoboxing and Unboxing
