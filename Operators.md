@@ -13,23 +13,27 @@ Operations in an expression are performed highest first, from left to right, exc
 1. ||
 1. =, +=, -=, *=, /=, %=
 
-## Arithmetic
+## Arithmetic Operators
 ```
 If x = 7 and y = 2 then
 
-Addition:       x + y = 9 
-Subtraction:    x - y = 5
-Multiplication:   x*y = 14
-Division:         x/y = 3 (Integer division truncates the answer to the lower integer)
-Modulus:          x%y = 1 (gives the remainder when 7 is divided by 2)
+Addition       : x + y = 9 
+Subtraction    : x - y = 5
+Multiplication : x * y = 14
+Division       : x / y = 3 (Integer division truncates to the lower integer)
+Modulus        : x % y = 1 (gives the remainder when 7 is divided by 2)
 ```
-## Logical
+## Logical Operators
+```
+NOT : !
+AND : &&
+OR  : ||
+```
+## Relational Operators
 ```
 NOT: !
 AND: &&
 OR:  ||
 ```
-## Language
-
 ## Operator Precidence
 
