@@ -14,20 +14,25 @@ At the end of N - 1 scans the array is sorted
 ## Algoritm
 ```
 int[] X; 
-int i, j;
+int i, j, indexOfSmallestX;
 
 for ( i = 0; i < X.length; i++ )
 {
-   for ( j = i; j < X.length; j++ )
+   indexOfSmallestX = i;
+   for ( j = i + 1; j < X.length; j++ )
    {
-       if (X[j] < X[i] )
+       if (X[j] < X[indexOfSmallest] )
        {
-          temp = X[j];
-          X[j] = x[i];
-          X[i] = temp;
+          indexOfSmallestX = j; 
        }
-    }
-}
+    } // End for ( j )
+
+   temp = X[i];
+   X[i] = X[indexOfSmallest];
+   X[indexOfSmallest] = temp;
+
+}  // End for ( i )
+
 ```
 
 ## Java Code
