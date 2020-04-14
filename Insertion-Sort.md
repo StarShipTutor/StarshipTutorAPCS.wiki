@@ -15,6 +15,7 @@ unsortedSubarray[] = X[largestSortedIndex + 1] ... X[N - 1]
 Scan sortedSubarray[] to find insertLocationIndex
 
 temp = X[largestSortedIndex + 1];
+
 Move elements from X[insertLocationIndex] to X[largestSortedIndex] up one
 
 X[insertLocationIndex] = temp;
