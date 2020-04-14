@@ -4,7 +4,7 @@ See also [tutorialspoint.com](https://www.tutorialspoint.com/data_structures_alg
 
 **Assume** an array of N items theArray[0] ... theArray[N - 1]
 
-Divide the array into a lower sorted part and an upper unsorted part delimited by : 
+Divide theArray[] into a lower sorted part and an upper unsorted part delimited by : 
 
 sortedSubarray[] = theArray[0] ... theArray[largestSortedIndex]
 
