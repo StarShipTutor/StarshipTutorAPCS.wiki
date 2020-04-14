@@ -1,4 +1,6 @@
-## Primitive Data Type - int
+## int : [docs.oracle.com](https://docs.oracle.com/en/java/javase/13/docs/api/java.base/java/lang/Integer.html)
+
+### Primitive Data Type - Integer
 
 * Contains - Signed Integer
 * Default - 0
