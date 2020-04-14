@@ -12,6 +12,8 @@
    // into a decelerations only block with initialization happening 
    // just before first use
 
+* **Integer Bases** : Decimal - 255, Hex - 0xFF, Octal - 0377, Binary 0b0010_1111
+
 ```
 
 ## Special Purpose Data Types
@@ -26,7 +28,6 @@
 * [int](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Int)
 * [long](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Long)
 
-* **Integer Bases** : Decimal - 255, Hex - 0xFF, Octal - 0377, Binary 0b0010_1111
 
 ## Floating Point Data Types
 
