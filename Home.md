@@ -22,8 +22,8 @@
 
 ### Sorting & Searching
 
-* [Selection Sort](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Array)
-* [Insertion Sort](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Stack)
+* [Selection Sort](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Selection-Sort)
+* [Insertion Sort](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Insertion-Sort)
 * [Merge Sort](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Queue)
 * [Quick Sort](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Queue)
 
