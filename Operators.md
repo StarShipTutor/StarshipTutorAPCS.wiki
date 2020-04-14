@@ -67,9 +67,9 @@ i++ : First use the value of i, then set i = i + 1;
 ```
 --i : the same as i = i - 1;
 i-- : First use the value of i, then set i = i - 1;
-
-Ternary Operator
-
+```
+### Ternary Operator
+```
 The ternary operator is a short hand for an if statement.
 It takes the form : A ? B : C
 
