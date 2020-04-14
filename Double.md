@@ -1,4 +1,6 @@
-## Primitive Data Type - double
+## double : [docs.oracle.com](https://docs.oracle.com/en/java/javase/13/docs/api/java.base/java/lang/Double.html)
+
+### Primitive Data Type - Double
 
 * Contains - IEEE 754 Floating Point Number
 * Default - 0.0
