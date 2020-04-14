@@ -24,11 +24,10 @@
 
 * [Selection Sort](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Selection-Sort)
 * [Insertion Sort](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Insertion-Sort)
-* [Merge Sort](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Queue)
-* [Quick Sort](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Queue)
-
-* [Sequential Search](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Queue)
-* [Binary Search](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Queue)
+* [Merge Sort](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Merge-Sort)
+* [Quick Sort](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Quick-Sort)
+* [Sequential Search](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Sequential-Search)
+* [Binary Search](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Binary-Search)
 
 ### AP CS Coding Examples
 
