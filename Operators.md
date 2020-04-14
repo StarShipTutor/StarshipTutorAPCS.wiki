@@ -57,7 +57,11 @@ Mod Equals     : %=   : x %= 2; The same as x = x % 2;
 ```
 ## Special Operators
 ```
-++i and i++  
---i and i-- 
+++i : the same as i = i + 1;
+i++ : First use the value of i, then set i = i + 1;
+
+--i : the same as i = i - 1;
+i-- : First use the value of i, then set i = i - 1;
+
 ```
 
