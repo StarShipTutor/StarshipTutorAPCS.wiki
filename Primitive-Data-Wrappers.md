@@ -18,7 +18,7 @@ For each of the eight primitive data types there are predefined wrapper classes 
 
 ### Floating Point Types
 
-Float
-Double
+* Float
+* Double
 
 ## Autoboxing and Unboxing
