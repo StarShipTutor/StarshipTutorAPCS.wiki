@@ -1,4 +1,6 @@
-## Primitive Data Type - char
+## char : [docs.oracle.com](https://docs.oracle.com/en/java/javase/13/docs/api/java.base/java/lang/Character.html)
+
+### Primitive Data Type - char
 
 * Contains - Unicode character, the numerical value is called a code point
 * Default - \u0000
