@@ -1,4 +1,6 @@
-## Primitive Data Type - float
+## float : [docs.oracle.com](https://docs.oracle.com/en/java/javase/13/docs/api/java.base/java/lang/Float.html)
+
+### Primitive Data Type - float
 
 * Contains - IEEE 754 Floating Point Number
 * Default - 0.0
