@@ -2,7 +2,7 @@ See also [tutorialspoint.com](https://www.tutorialspoint.com/data_structures_alg
 
 ## Concept
 
-**Assume** an array of N items X[0] ... X[N - 1]
+**Assume** an array of N items x[0] ... x[N - 1]
 
 Divide the array into a lower sorted part and an upper unsorted part delimited by : 
 
