@@ -80,7 +80,7 @@ For example :
 
 int aNumber = 5 > 10 ? 1 : 2;
 
-sets aNumber to 1
+sets aNumber to 2
 
 So the ternary operator is an inline function equivalent to : 
 
