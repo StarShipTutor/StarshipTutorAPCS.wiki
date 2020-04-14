@@ -31,6 +31,24 @@ OR  : ||
 ```
 ## Relational Operators
 ```
+Equal to                 : ==
+Not equal to             : !=
+Greater than             :  >
+Less than                :  <
+Greater than or equal to : >=
+Less than or equal to    : <=
+```
+## Assignment Operators
+```
+Equals         :  =   : x  = 2; stores the value 2 in the variable x
+Plus Equals    : +=   : x += 2; The same as x = x + 2;
+Minus Equals   : -=   : x -= 2; The same as x = x - 2;
+Times Equals   : *=   : x *= 2; The same as x = x * 2;
+Divide Equals  : /=   : x /= 2; The same as x = x / 2;
+Mod Equals     : %=   : x %= 2; The same as x = x % 2;
+```
+## Relational Operators
+```
 equal to                 : ==
 not equal to             : !=
 greater than             :  >
@@ -38,5 +56,4 @@ less than                :  <
 greater than or equal to : >=
 less than or equal to    : <=
 ```
-## Operator Precidence
 
