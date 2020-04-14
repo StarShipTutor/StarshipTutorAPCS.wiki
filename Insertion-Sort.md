@@ -67,7 +67,10 @@ for (
        theArray[i + 1] = theArray[i]; 
     }
 
+    if ( insertLocationIndex  < largestSortedIndex ) // if == do nothing
+    {
        theArray[insertLocationIndex] = tempValue; // Do the insertion
+    }
 
 }  // End for ( largestSortedIndex )
 
