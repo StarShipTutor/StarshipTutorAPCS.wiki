@@ -53,32 +53,23 @@ for (
           insertLocationIndex++
        )
    {
-       while (
-                theArray[insertLocationIndex] < tempValue
-                &&
-                insertLocationIndex < largestSortedIndex
-             )
+       if ( theArray[insertLocationIndex] >= tempValue )
        {
-          insertLocationIndex++; 
-       } // End While
-
-        // Shuffle up array values to make room for insertion of tempValue
-
-       for ( int i = largestSortedIndex + 1; i > largestSortedIndex; i--)
-       {
-          theArray[i + 1] = theArray[i]; 
-
-       } // End for ( i )
-
-       theArray[insertLocationIndex] = tempValue; // Do the insertion
+          break; // insertLocationIndex set, exit loop
+       }
 
     } // End for ( insertLocationIndex )
 
-   temp = X[i];
-   X[i] = X[indexOfSmallest];
-   X[indexOfSmallest] = temp;
+    // Shuffle up array values to make room for insertion of tempValue
 
-}  // End for ( i )
+    for ( int i = largestSortedIndex; i >= insertLocationIndex; i--)
+    {
+       theArray[i + 1] = theArray[i]; 
+    }
+
+       theArray[insertLocationIndex] = tempValue; // Do the insertion
+
+}  // End for ( largestSortedIndex )
 
 ```
 
