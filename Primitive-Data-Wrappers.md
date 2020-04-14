@@ -6,7 +6,7 @@ For each of the eight primitive data types there are predefined wrapper classes 
 
 ### Special Purpose Data Types
 
-* [boolean](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Boolean)
+* [boolean](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Boolean) : [docs.oracle.com](https://docs.oracle.com/en/java/javase/13/docs/api/java.base/java/lang/Boolean.html)
 * [char](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Char)
 
 ### Integer Data Types
