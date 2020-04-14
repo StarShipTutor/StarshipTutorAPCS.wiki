@@ -62,7 +62,7 @@ for (
 
     // Shuffle up array values to make room for insertion of tempValue
 
-    for ( int i = largestSortedIndex; i >= insertLocationIndex; i--)
+    for ( int i = largestSortedIndex; i > insertLocationIndex; i--)
     {
        theArray[i + 1] = theArray[i]; 
     }
