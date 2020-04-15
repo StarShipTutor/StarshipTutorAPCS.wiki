@@ -4,7 +4,7 @@
 ## Variable Declaration and Initialization
 
 ```
-   String aString = "Really Quit?";
+   String aString = "This is a String literal.";
 
 ```
 
