@@ -37,6 +37,7 @@ int[] data = { 1, 2, 3};
 ## Some Useful Static Methods
 ```
 import java.util.Arrays;
+
 boolean Arrays.equals   ( anArray, anotherArray );   // numerically
 boolean Arrays.compare  ( anArray, anotherArray );   // lexicographically
 int[]   Arrays.copyOf   ( int[] anArray, newLength); // copy with pad or truncate
