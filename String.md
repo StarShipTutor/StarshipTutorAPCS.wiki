@@ -14,6 +14,7 @@
    // You can treat a string literal as an object
 
    String aString = "This is a String literal.";
+
    ( aString.length() == "This is a String literal."..length() ) == true
 
 ```
