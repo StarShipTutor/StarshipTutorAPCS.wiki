@@ -9,7 +9,7 @@
    // or
 
    char aCharArray[] = {'a', 'b', 'c'};
-   String aString = new String(aCharArray);
+   String aString = new String( aCharArray );
 
    // You can treat a string literal as an object
 
