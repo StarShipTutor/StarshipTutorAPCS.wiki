@@ -4,6 +4,12 @@
 ## Variable Declaration and Initialization
 
 ```
+   String str = "abc";
+ 
+   // or
+
+   char data[] = {'a', 'b', 'c'};
+   String str = new String(data);
 
    // You can treat a string literal as an object
 
