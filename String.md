@@ -15,7 +15,7 @@
 
    String aString = "This is a String literal.";
 
-   ( aString.length() == "This is a String literal."..length() ) == true
+   ( aString.length() == "This is a String literal.".length() ) == true
 
 ```
 
