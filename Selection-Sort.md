@@ -39,5 +39,35 @@ for ( i = 0; i < X.length; i++ )
 
 ## Java Code
 
+```
+ public void selectionSort ()
+    {
+        for (int sortedIndex = 0; sortedIndex < this.size(); sortedIndex++)
+        {
+            int tempValue;
+            int unsortedIndex;
+
+            int minIndex = sortedIndex;                 // Starting point for unsorted list
+            for ( unsortedIndex = sortedIndex; unsortedIndex < this.size(); unsortedIndex++)
+            {
+
+                if (( int ) this.get( unsortedIndex ) < ( int ) this.get( minIndex ))
+
+                {
+                    minIndex = unsortedIndex;            // log location of nextGuess as new smallest value
+                }
+            } // End For ( unsortedIndex )
+
+            if (( int ) this.get( minIndex ) < ( int ) this.get(sortedIndex))   // If smallest value is smaller than the initial guess
+            {
+                tempValue = ( int ) this.get ( minIndex );
+                this.set(minIndex, this.get(sortedIndex));  // Swap new smallest value into place
+                this.set(sortedIndex, tempValue);
+            }
+        } // End for ( sortedIndex ) 
+    } // selectionSort
+
+```
+
 
 
