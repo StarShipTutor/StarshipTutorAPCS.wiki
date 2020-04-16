@@ -78,4 +78,40 @@ for (
 
 ## Java Code
 
+```
+public void insertionSort ()
+    {
+        // System.out.println ( "\nin insertionSort" );
 
+        for (int sortedIndex = 0; sortedIndex < this.size() - 1; sortedIndex++)
+        {
+            int nextInsertValue, nextInsertIndex;
+            int scanIndex, insertIndex;
+
+            insertIndex = nextInsertIndex = sortedIndex + 1;
+
+            nextInsertValue = ( int ) this.get( nextInsertIndex );     // New value to insert
+            for ( scanIndex = 0; scanIndex <= sortedIndex; scanIndex++)
+            {
+                if ( nextInsertValue < ( int ) this.get( scanIndex ))
+                {
+                    break;   // scanIndex is left at the insert location
+                }
+            } // End For ( scanIndex )
+
+            // Now move up and insert at insertIndex
+
+            if (scanIndex < nextInsertIndex )
+            {
+                for ( int i = nextInsertIndex; i > scanIndex; i-- )
+                {
+                    this.set ( i, this.get ( i - 1));  // Move up elements
+                }
+
+                this.set (scanIndex, nextInsertValue );
+            }
+
+        } // End for ( sortedIndex )
+
+    } // End insertionSort ()
+```
