@@ -1,4 +1,4 @@
-### Object Oriented Software - Theory
+### Object Oriented Programing - Theory
 
 * JavaDoc
 * Packages
