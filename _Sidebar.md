@@ -4,6 +4,6 @@
 1. [Data Structures](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Data-Structures)
 1. [Sorting & Searching](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Sorting-&-Searching)
 1. [AP CS Examples](https://github.com/crubble/StarshipTutor-AP-CS/wiki/AP-CS-Coding-Examples)
-1. [OOS - Theory](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Object-Oriented-Software---Theory)
-1. [OOS - Examples](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Object-Oriented-Software---Examples)
+1. [OOP - Theory](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Object-Oriented-Programing-Theory)
+1. [OOP - Examples](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Object-Oriented-Programing-Examples)
 
