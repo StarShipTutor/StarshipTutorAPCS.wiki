@@ -32,7 +32,7 @@
 ### AP CS Coding Examples
 
 
-### Object Oriented Software - Theory
+### Object Oriented Programing - Theory
 
 * [Packages](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Packages)
 * [Classes](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Classes)
@@ -40,8 +40,9 @@
 * [Object Oriented Design](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Object-Oriented-Design)
 * [Design Patterns](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Design-Patterns)
 
-### Object Oriented Software - Examples
+### Object Oriented Programing - Examples
 
+* OOP Examples
 * Design Patterns
 
 ## Test Apps
