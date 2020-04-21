@@ -42,11 +42,11 @@
 
 ### Object Oriented Software - Examples
 
-* Test Examples
 * Design Patterns
 
 ## Test Apps
 
+* [AP Test Examples](https://github.com/crubble/StarshipTutor-AP-CS/wiki/AP-Test-Examples)
 * List Test Apps
 * Sort Test Apps
 
