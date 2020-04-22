@@ -1,9 +1,5 @@
-## [Barron's 7th Ed.](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Barron's-7th-Ed.)
+## [Barron's 7th Ed.- P. 408](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Barron's-7th-Ed.)
 
-* Practice Test 2
-* Practice Test 3
 
-## [Barron's 9th Ed.](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Barron's-9th-Ed.)
+## [Barron's 9th Ed.- P. 460](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Barron's-9th-Ed.)
 
-* Practice Test 2
-* Practice Test 3
