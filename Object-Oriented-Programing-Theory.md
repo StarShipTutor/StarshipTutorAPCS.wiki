@@ -3,6 +3,6 @@
 * JavaDoc
 * Packages
 * Classes
-* Methodes
+* Methods
 * Object Oriented Design
 * Design Patterns 
