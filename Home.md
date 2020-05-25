@@ -18,6 +18,14 @@
 * [Methods](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Methods)
 * [Control Flow and Interaction with Variables](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Interaction-with-Variables)
 
+### Object Oriented Programing
+
+* [Classes](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Classes)
+* [Methods](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Methods)
+* [Packages](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Packages)
+* [Object Oriented Design](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Object-Oriented-Design)
+* [Design Patterns](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Design-Patterns)
+
 ### Data Structures
 
 * [Array](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Array)
@@ -35,15 +43,6 @@
 * [Binary Search](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Binary-Search)
 
 ### AP CS Coding Examples
-
-
-### Object Oriented Programing - Theory
-
-* [Packages](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Packages)
-* [Classes](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Classes)
-* [Methods](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Methods)
-* [Object Oriented Design](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Object-Oriented-Design)
-* [Design Patterns](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Design-Patterns)
 
 ### Object Oriented Programing - Examples
 
