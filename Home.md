@@ -1,9 +1,10 @@
 ## AP CS Java Notes
 
-### Java Reference Websites
+### Java Tools
 
+* [Development Tools](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Development-Tools)
+* [w3schools Tutorials](https://github.com/crubble/StarshipTutor-AP-CS/wiki/w3schools)
 * [Oracle References](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Oracle-References)
-* [w3schools References](https://github.com/crubble/StarshipTutor-AP-CS/wiki/w3schools-References)
 
 ### Data Types
 
