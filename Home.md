@@ -25,7 +25,6 @@
 * [Methods](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Methods)
 * [Packages](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Packages)
 * [Object Oriented Design](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Object-Oriented-Design)
-* [Design Patterns](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Design-Patterns)
 
 ### Data Structures
 
