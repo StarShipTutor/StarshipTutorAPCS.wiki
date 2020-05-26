@@ -1,4 +1,4 @@
-## Reference Data Type
+## Reference Data Types
 
 A reference data type can be anything, but there are three key built in data types that you need to know well : Array, String and List.
 
