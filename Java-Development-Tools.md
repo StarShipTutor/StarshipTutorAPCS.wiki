@@ -15,3 +15,9 @@ For AP Computer Science we recommend IntelliJ since it is focused on Java.
 ## Multilingual IDE
 
    Visual Studio Code - [visualstudio.com](https://code.visualstudio.com)
+
+## Intelli J IDEA Notes
+
+* Install Intelli J IDEA ( Page )
+* Oracle Java Documentation ( [Java 13](https://docs.oracle.com/en/java/javase/13/docs/api/index.html) )
+ 
