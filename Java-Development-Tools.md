@@ -1,6 +1,8 @@
 ## Java Development Tools
 
-These are three tools that we recommend. 
+These are three tools that we recommend.
+
+For AP Computer Science we recommend IntelliJ since it is focused on Java.
 
 ## Text Editor
 
