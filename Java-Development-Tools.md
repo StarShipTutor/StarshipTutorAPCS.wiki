@@ -8,7 +8,7 @@ These are three tools that we recommend.
    
 ## Integrated Development Environment ( IDE ) 
 
-    IntelliJ IDEA - [jetbrains.com](https://www.jetbrains.com/idea/)
+   IntelliJ IDEA - [jetbrains.com](https://www.jetbrains.com/idea/)
 
 ## Multilingual IDE
 
