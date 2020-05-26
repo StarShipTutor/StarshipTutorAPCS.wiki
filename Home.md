@@ -31,6 +31,9 @@
 * [Array](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Array)
 * [String](https://github.com/crubble/StarshipTutor-AP-CS/wiki/String)
 * [List](https://github.com/crubble/StarshipTutor-AP-CS/wiki/List)
+* [Advanced Data Structures](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Data-Structures)
+
+ 
 
 ### Sorting & Searching
 
