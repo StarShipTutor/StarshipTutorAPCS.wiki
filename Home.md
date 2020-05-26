@@ -29,9 +29,8 @@
 ### Data Structures
 
 * [Array](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Array)
-* [Stack](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Stack)
-* [Queue](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Queue)
-* [Linked Lists](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Linked-Lists)
+* [String](https://github.com/crubble/StarshipTutor-AP-CS/wiki/String)
+* [List](https://github.com/crubble/StarshipTutor-AP-CS/wiki/List)
 
 ### Sorting & Searching
 
@@ -44,19 +43,7 @@
 
 ### AP CS Coding Examples
 
-### Object Oriented Programing - Examples
-
-* OOP Examples
-* Design Patterns
-
-## Test Apps
-
 * [AP Test Examples](https://github.com/crubble/StarshipTutor-AP-CS/wiki/AP-Test-Examples)
 * List Test Apps
 * Sort Test Apps
 
-## Intelli J IDEA Notes
-
-* Install Intelli J IDEA ( Page )
-* Oracle Java Documentation ( [Java 13](https://docs.oracle.com/en/java/javase/13/docs/api/index.html) )
- 
