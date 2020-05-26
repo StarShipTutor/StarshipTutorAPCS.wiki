@@ -8,8 +8,8 @@ These are three tools that we recommend.
    
 ## Integrated Development Environment ( IDE ) 
 
-   Atom - [atom.io](https://atom.io)
+    IntelliJ IDEA - [jetbrains.com](https://www.jetbrains.com/idea/)
 
 ## Multilingual IDE
 
-   Visual Studio Code - [visualstudio.com](https://visualstudio.com)
+   Visual Studio Code - [visualstudio.com](https://code.visualstudio.com)
