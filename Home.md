@@ -19,7 +19,7 @@
 * [Methods](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Methods)
 * [Control Flow and Interaction with Variables](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Interaction-with-Variables)
 
-### Object Oriented Programing
+### Object Oriented Programing - OOP
 
 * [Classes](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Classes)
 * [Methods](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Methods)
