@@ -1,5 +1,5 @@
 1. [Home](https://github.com/crubble/StarshipTutor-AP-CS/wiki)
-1. [Java Reference Websites](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Java-Reference-Websites)
+1. [Java Tools](https://github.com/crubble/StarshipTutorAPCS/wiki/Java-Tools)
 1. [Data Types](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Data-Types)
 1. [Control Flow](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Control-flow)
 1. [Data Structures](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Data-Structures)
