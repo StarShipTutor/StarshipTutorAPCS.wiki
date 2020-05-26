@@ -6,7 +6,7 @@ The data structures required for AP CS are :
 * [String](https://github.com/crubble/StarshipTutor-AP-CS/wiki/String)
 * [List](https://github.com/crubble/StarshipTutor-AP-CS/wiki/List)
 
-Other data structures you may come across are : 
+Advanced data structures you may come across are : 
 
 * [Stack](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Stack)
 * [Queue](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Queue)
