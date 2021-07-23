@@ -3,7 +3,7 @@ There are three looping structures in Java. These loops print out the chars 0 to
 ## The For Loop
 
 ```
-for ( int i = 0, i < 10, i++ )
+for ( int i = 0; i < 10; i++ )
 {
    System.out.println(i);
 }
